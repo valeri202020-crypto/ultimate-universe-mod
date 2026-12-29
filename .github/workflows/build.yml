@@ -25,10 +25,11 @@ jobs:
           gradle-version: '9.2.1'
 
       - name: Build Minecraft mod
+        working-directory: ./ultimate-universe-mod
         run: gradle build
 
       - name: Upload compiled mod
         uses: actions/upload-artifact@v4
         with:
           name: ultimate-universe-mod
-          path: build/libs/*.jar
+          path: ultimate-universe-mod/build/libs/*.jar
