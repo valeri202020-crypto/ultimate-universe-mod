@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ultimate_universe",
+  "version": "${version}",
+  "name": "The Ultimate Universe",
+  "description": "A procedural universe exploration mod: galaxies, star systems, planets and cosmic discoveries.",
+  "authors": ["Universe Mod Team"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.ultiverse.UltimateUniverseMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
